@@ -7,7 +7,7 @@
 
 ##  Project Overview
 
-This project analyzes OLA ride booking data using **SQL** and **Power BI** to uncover valuable business insights related to ride demand, cancellations, customer satisfaction, revenue, payment methods, and vehicle performance.
+This project analyzes OLA ride booking data using **SQL** and **Power BI** to uncover valuable business insights related to ride demand, cancellations, revenue, payment methods, and vehicle performance.
 
 The project demonstrates end-to-end data analysis skills, including data cleaning, SQL querying, KPI creation, dashboard development, and business insight generation.
 
@@ -31,7 +31,6 @@ OLA-Ride-Analytics/
 │   ├── Dashboard.png
 │   ├── Revenue.png
 │   ├── Cancellation.png
-│   ├── Ratings.png
 │   └── Vehicle_Type.png
 │
 └── README.md
@@ -91,17 +90,11 @@ The dataset contains information about OLA ride bookings including:
 
 ✔ Revenue by Payment Method
 
-✔ Customer Rating Analysis
-
-✔ Driver Rating Distribution
-
 ✔ Ride Distance Trends
 
 ✔ Cancellation Analysis
 
 ✔ Top Customers
-
-✔ Customer vs Driver Ratings
 
 ---
 
@@ -121,8 +114,6 @@ The dataset contains information about OLA ride bookings including:
 - Cancelled Bookings
 - Total Revenue
 - Average Ride Distance
-- Average Customer Rating
-- Average Driver Rating
 - Cancellation Rate
 
 ---
@@ -133,7 +124,6 @@ The dataset contains information about OLA ride bookings including:
 - UPI emerged as the most preferred payment method.
 - Most ride cancellations were initiated by customers.
 - Weekend ride demand was significantly higher than weekdays.
-- Average customer rating remained above 4.2 across most vehicle categories.
 - Premium vehicle types recorded higher average booking values.
 
 ---
